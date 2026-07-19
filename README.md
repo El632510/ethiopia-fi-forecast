@@ -33,18 +33,6 @@ ethiopia-fi-forecast/
 └── .github/workflows/unittests.yml
 ```
 
-## How to run this
-
-1. Create a virtual environment and install dependencies:
-   ```
-   pip install -r requirements.txt
-   ```
-2. Run the notebooks in order: `task1_data_exploration_enrichment.ipynb` first (it produces
-   the enriched dataset in `data/processed/`), then `task2_eda.ipynb`.
-3. Run the tests:
-   ```
-   pytest tests/ -v
-   ```
 
 ## Data
 
