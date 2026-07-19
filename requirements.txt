@@ -1,0 +1,12 @@
+pandas
+openpyxl
+matplotlib
+seaborn
+numpy
+pytest
+jupyter
+nbformat
+nbclient
+ipykernel
+statsmodels
+streamlit
