@@ -1,0 +1,17 @@
+parent_id,event_name,category,event_date,related_indicator,pillar,impact_direction,impact_magnitude,signed_score,impact_estimate,lag_months,evidence_basis,comparable_country,confidence,refined_estimate
+EVT_0001,Telebirr Launch,,2021-05-17 00:00:00,ACC_OWNERSHIP,ACCESS,increase,high,3,15.0,12,literature,Kenya,medium,3.75
+EVT_0001,Telebirr Launch,,2021-05-17 00:00:00,USG_TELEBIRR_USERS,USAGE,increase,high,3,,3,empirical,,high,
+EVT_0001,Telebirr Launch,,2021-05-17 00:00:00,USG_P2P_COUNT,USAGE,increase,high,3,25.0,6,empirical,,medium,25.0
+EVT_0002,Safaricom Ethiopia Commercial Launch,,2022-08-01 00:00:00,ACC_4G_COV,ACCESS,increase,medium,2,15.0,12,empirical,,medium,15.0
+EVT_0002,Safaricom Ethiopia Commercial Launch,,2022-08-01 00:00:00,AFF_DATA_INCOME,AFFORDABILITY,decrease,medium,-2,-20.0,12,literature,Rwanda,medium,-5.0
+EVT_0003,M-Pesa Ethiopia Launch,,2023-08-01 00:00:00,USG_MPESA_USERS,USAGE,increase,high,3,,3,empirical,,high,
+EVT_0003,M-Pesa Ethiopia Launch,,2023-08-01 00:00:00,ACC_MM_ACCOUNT,ACCESS,increase,medium,2,5.0,6,theoretical,,medium,1.25
+EVT_0004,Fayda Digital ID Program Rollout,,2024-01-01 00:00:00,ACC_OWNERSHIP,ACCESS,increase,medium,2,10.0,24,literature,India,medium,2.5
+EVT_0004,Fayda Digital ID Program Rollout,,2024-01-01 00:00:00,GEN_GAP_ACC,GENDER,decrease,medium,-2,-5.0,24,literature,India,medium,-1.25
+EVT_0005,Foreign Exchange Liberalization,,2024-07-29 00:00:00,AFF_DATA_INCOME,AFFORDABILITY,increase,high,3,30.0,3,empirical,,high,30.0
+EVT_0007,M-Pesa EthSwitch Integration,,2025-10-27 00:00:00,USG_MPESA_ACTIVE,USAGE,increase,medium,2,15.0,3,literature,Tanzania,medium,3.75
+EVT_0007,M-Pesa EthSwitch Integration,,2025-10-27 00:00:00,USG_P2P_COUNT,USAGE,increase,medium,2,10.0,3,literature,Tanzania,medium,2.5
+EVT_0008,EthioPay Instant Payment System Launch,,2025-12-18 00:00:00,USG_P2P_COUNT,USAGE,increase,medium,2,15.0,6,literature,India,medium,3.75
+EVT_0010,Safaricom Ethiopia Price Increase,,2025-12-15 00:00:00,AFF_DATA_INCOME,AFFORDABILITY,increase,low,1,10.0,1,empirical,,high,10.0
+EVT_0001,Telebirr Launch,,2021-05-17 00:00:00,USG_DIGITAL_PAYMENT,USAGE,increase,high,3,,12,theoretical,,medium,
+EVT_0004,Fayda Digital ID Program Rollout,,2024-01-01 00:00:00,USG_WAGE_ACCOUNT,USAGE,increase,medium,2,,24,literature,India,medium,
